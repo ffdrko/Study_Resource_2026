@@ -1,4 +1,0 @@
-play
-write
-checl
-clean
