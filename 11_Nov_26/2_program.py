@@ -1,0 +1,1 @@
+print("Your Learning Path:\n - Python Basics\n - Data Engineering\n - AI")
